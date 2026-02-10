@@ -1,0 +1,25 @@
+{
+    "name": "cradeq/commonmark-strikethrough-sub-sup-extension",
+    "type": "commonmark-extension",
+    "description": "Adds support for strikethrough, subscript and superscript in Markdown (using `<del>`, `<sub>` and `<sup>` HTML tags).",
+    "keywords": ["commonmark", "markdown", "extension", "sub", "sup", "subscript", "superscript", "strikethrough", "tilde"],
+    "homepage": "https://github.com/Cradeq/commonmark-strikethrough-sub-sup-extension",
+    "license": "MIT",
+    "require": {
+        "php": "^8.0",
+        "league/commonmark": "^2.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Cradeq\\CommonMark\\StrikethroughSubSupExtension\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Cradeq\\CommonMark\\StrikethroughSubSupExtension\\Tests\\": "tests/"
+        }
+    }
+}
